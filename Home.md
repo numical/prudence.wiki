@@ -28,5 +28,15 @@ Be warned - this might reveal some of how the mind of numical works...
 * now create skeleton components - ```App, Criteria, Results``` and run up in dev mode
 * looks good! (well, actually - awful) - take a look: checkout git tag [01-dev-skeleton](https://github.com/numical/prudence/tree/01-dev-skeleton) and run ```npm start```
 
+# Building and testing walking skeleton
+* add a build script to package.json - using rimraf to ensure complete rebuild
+* add selenium-based acceptance tests
+* note: selenium requires binary drivers for each browser you wish to test on: skip the acceptance tests
+* the easiest way is to add a symlink to the bundled driver file (MacOS only)  using the shell script ```createSymLinkOnpath.sh``` in the ```bin``` directory
+* if you do not wish to do this, the just skip running the acceptance tests
+* one gotcha is running the tests against a build off a local web server - the package npm-run-all helps hugely here 
+* also using mocha, chai, http-server
+* take a look: checkout tag [02-walking-skeleton](https://github.com/numical/prudence/tree/02-walking-skeleton) and run ```npm test```
+
 
 

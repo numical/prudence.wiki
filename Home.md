@@ -20,13 +20,13 @@ Be warned - this might reveal some of how the mind of numical works...
 * a note of the last decision: have been dying to try it out parceljs - this is a perfect use case ;-)
 * iterative model of development, and lack of standards to adhere to, mean the code evolution likely to be rapid; hence code quality measures to focus on acceptance testing rather than unit testing - the latter only where a TDD approach supports component development
 
-# Let's go...
+# Let's go... the development skeleton
 * ```npm i react react-dom babel-preset-react babel-preset-env parcel-bundler```
 * note: [this](http://blog.jakoblind.no/react-parcel) is a nice intro to setting up a parceljs-based project;
 * ```.bablerc``` and ```.browserslistrc``` set up to target only modern browsers so hopefully minimal transpilation
 * more ```.gitignore``` faff for parcel and IDE artifacts
 * now create skeleton components - ```App, Criteria, Results``` and run up in dev mode
-* looks good! (well, actually - awful) - take a look: checkout git tag '01-dev-skeleton' and run ```npm start```
+* looks good! (well, actually - awful) - take a look: checkout git tag [01-dev-skeleton](https://github.com/numical/prudence/tree/01-dev-skeleton) and run ```npm start```
 
 
 

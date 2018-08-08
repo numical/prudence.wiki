@@ -38,5 +38,12 @@ Be warned - this might reveal some of how the mind of numical works...
 * also using mocha, chai, http-server
 * take a look: checkout tag [02-walking-skeleton](https://github.com/numical/prudence/tree/02-walking-skeleton) and run ```npm test```
 
+# Start structuring the app
+* start adding mock functionality to suss out the structure of the app and the data flows
+* a gotcha with es6/7 stuff - object rest spreading, async/await etc. - had to fiddle with babel
+* take a look: checkout tag [03-data-flow](https://github.com/numical/prudence/tree/03-data-flow)
+
+
+
 
 

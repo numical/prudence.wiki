@@ -47,14 +47,18 @@ Be warned - this might reveal some of how the mind of numical works...
 * ultimately an alternative ```Error``` component will be required 
 * take a look: checkout tag [03-data-flow](https://github.com/numical/prudence/tree/03-data-flow)
 
+# Add an error flow
+* add criteria elements - currently just text boxes for URL and queryString
+* note that we are going down the developer-friendly (and development-friendly) explicit String approach rather than a graphical form
+* think now how errors will be handled
+* also enable a repeatable, deterministic test mode
+* take a look: checkout tag [04-error-flow](https://github.com/numical/prudence/tree/04-error-flow)
+
 # Immediate Plans
-1. add URL and queryString fields to Criteria
-2. when URL value is 'test' use stubbed responses from fetch wrapper
-3. finally (!) add Wreck for http calls
-4. handle errors by substituting Error component for Results component
-5. display results in 'raw' mode (JSON.stringify)
-6. add display mode to Results - 'raw' and, say, 'pretty'
-7. illustrate development of 'pretty' display mode -  a true component heirarchy based on a tree walk
+1. add Wreck library for http calls
+1. display results in 'raw' mode (JSON.stringify)
+1. add display mode to Results - 'raw' and, say, 'pretty'
+1. illustrate development of 'pretty' display mode -  a true component heirarchy based on a tree walk
 
 # Future Plans
 * back to Criteria: decide whether form or intelligent-text (auto-complete etc) approach is more developer-friendly

@@ -42,6 +42,9 @@ Be warned - this might reveal some of how the mind of numical works...
 # Start structuring the app
 * start adding mock functionality to suss out the structure of the app and the data flows
 * a gotcha with es6/7 stuff - object rest spreading, async/await etc. - had to fiddle with babel
+* so have decided on the (pretty obvious) duo of a ```Criteria``` component that builds up a query string and a ```Results``` component that deals with a returned array
+* the actual HTTP call is hived off into a wrapper module
+* ultimately an alternative ```Error``` component will be required 
 * take a look: checkout tag [03-data-flow](https://github.com/numical/prudence/tree/03-data-flow)
 
 

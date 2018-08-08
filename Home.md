@@ -14,10 +14,11 @@ Be warned - this might reveal some of how the mind of numical works...
 
 # Initial technical decisions
 * a powerful UI  is best evolved with user feedback; hence low coupling/high cohesion essential for incremental application development; hence use a component model - React
-* to ```create-react-app``` not to ```create-react-app```?  on balance not - as all the bells and whistles it brings are targeted at comsumer apps and are overkill here; moreover I should write some code too...
-* data handling? flux? redux?  Probably all overkill as no CRUD needed - rely on top component pushing properties down - this might be require revisiting as the serach query UI becomes more complicated 
+* moreover the data flows (essentially long, deep arrays) suit  functional approach to UI rendering - again a React strength
+* to ```create-react-app``` or not to ```create-react-app```?  On balance not - as all the bells and whistles it brings are targeted at comsumer apps and are overkill here; moreover I should write some code too...
+* data handling? flux? redux?  Probably all overkill as no CRUD needed - rely on top component pushing properties down - this might be require revisiting as the search query UI becomes more complicated 
 *  as prettiness not sought basic css will be about the only non-js assets; hence simple build system will be sufficient; hence no webpack (!); let's try parceljs instead
-* a note of the last decision: have been dying to try it out parceljs - this is a perfect use case ;-)
+* a note of the last decision: have been dying to try it out parceljs - this is a perfect use case :-)
 * iterative model of development, and lack of standards to adhere to, mean the code evolution likely to be rapid; hence code quality measures to focus on acceptance testing rather than unit testing - the latter only where a TDD approach supports component development
 
 # Let's go... the development skeleton

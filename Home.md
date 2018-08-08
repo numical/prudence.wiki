@@ -32,7 +32,7 @@ Be warned - this might reveal some of how the mind of numical works...
 # Building and testing walking skeleton
 * add a build script to package.json - using rimraf to ensure complete rebuild
 * add selenium-based acceptance tests
-* note: selenium requires binary drivers for each browser you wish to test on: skip the acceptance tests
+* note: selenium requires binary drivers for each browser you wish to test on
 * the easiest way is to add a symlink to the bundled driver file (MacOS only)  using the shell script ```createSymLinkOnpath.sh``` in the ```bin``` directory
 * if you do not wish to do this, the just skip running the acceptance tests
 * one gotcha is running the tests against a build off a local web server - the package npm-run-all helps hugely here 
@@ -47,6 +47,19 @@ Be warned - this might reveal some of how the mind of numical works...
 * ultimately an alternative ```Error``` component will be required 
 * take a look: checkout tag [03-data-flow](https://github.com/numical/prudence/tree/03-data-flow)
 
+# Immediate Plans
+1. add URL and queryString fields to Criteria
+2. when URL value is 'test' use stubbed responses from fetch wrapper
+3. finally (!) add Wreck for http calls
+4. handle errors by substituting Error component for Results component
+5. display results in 'raw' mode (JSON.stringify)
+6. add display mode to Results - 'raw' and, say, 'pretty'
+7. illustrate development of 'pretty' display mode -  a true component heirarchy based on a tree walk
+
+# Future Plans
+* back to Criteria: decide whether form or intelligent-text (auto-complete etc) approach is more developer-friendly
+* in real world probably the latter but likely just to use an existing library
+* hence might go down form approach to better demo intra-component data flows.
 
 
 

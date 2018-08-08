@@ -54,8 +54,13 @@ Be warned - this might reveal some of how the mind of numical works...
 * also enable a repeatable, deterministic test mode
 * take a look: checkout tag [04-error-flow](https://github.com/numical/prudence/tree/04-error-flow)
 
+# Add HTTP calls
+* using fetch without polyfill
+* kept test mode as well
+* take a look: checkout tag [05-add-fetch](https://github.com/numical/prudence/tree/05-add-fetch)
+
+
 # Immediate Plans
-1. add Wreck library for http calls
 1. display results in 'raw' mode (JSON.stringify)
 1. add display mode to Results - 'raw' and, say, 'pretty'
 1. illustrate development of 'pretty' display mode -  a true component heirarchy based on a tree walk

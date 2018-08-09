@@ -1,7 +1,7 @@
 # tldr
 Welcome to the prudence wiki!
-This single page wiki is stream-of-consciousness-style summary of the thinking behind the development of prudence.
-Be warned - this might reveal some of how the mind of numical works...
+This single page wiki is a stream-of-consciousness-style summary of the thinking behind the development of prudence.
+Be warned - this might reveal some of how my mind works...
 
 # Initial design assumptions
 * the brief is (probably intentionally) broad, hence many functional options
@@ -69,6 +69,7 @@ Be warned - this might reveal some of how the mind of numical works...
 * back to Criteria: decide whether form or intelligent-text (auto-complete etc) approach is more developer-friendly
 * in real world probably the latter but likely just to use an existing library
 * hence might go down form approach to better demo intra-component data flows.
+* serach history accessible via dropdown
 
 
 

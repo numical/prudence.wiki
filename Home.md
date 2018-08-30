@@ -64,15 +64,16 @@ Be warned - this might reveal some of how my mind works...
 * take a look: checkout tag [05-add-fetch](https://github.com/numical/prudence/tree/06-raw-results)
 
 # Immediate Plans
-1. display results in 'raw' mode (JSON.stringify)
-1. add display mode to Results - 'raw' and, say, 'pretty'
+1. make results in 'raw' mode more readable - a tree? say [react-json-view](https://github.com/mac-s-g/react-json-view)
+1. add display mode to Results - 'raw' and, say, 'tree'
 1. illustrate development of 'pretty' display mode -  a true component heirarchy based on a tree walk
 
 # Future Plans
 * back to Criteria: decide whether form or intelligent-text (auto-complete etc) approach is more developer-friendly
 * in real world probably the latter but likely just to use an existing library
 * hence might go down form approach to better demo intra-component data flows.
-* serach history accessible via dropdown
+* search history accessible via dropdown
+* eventually, styling
 
 
 

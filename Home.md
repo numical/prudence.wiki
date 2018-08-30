@@ -59,6 +59,9 @@ Be warned - this might reveal some of how my mind works...
 * kept test mode as well
 * take a look: checkout tag [05-add-fetch](https://github.com/numical/prudence/tree/05-add-fetch)
 
+# Display raw results 
+* add another component to display the stringified results
+* take a look: checkout tag [05-add-fetch](https://github.com/numical/prudence/tree/06-raw-results)
 
 # Immediate Plans
 1. display results in 'raw' mode (JSON.stringify)

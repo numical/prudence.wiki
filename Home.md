@@ -61,7 +61,12 @@ Be warned - this might reveal some of how my mind works...
 
 # Display raw results 
 * add another component to display the stringified results
-* take a look: checkout tag [05-add-fetch](https://github.com/numical/prudence/tree/06-raw-results)
+* take a look: checkout tag [06-raw-results](https://github.com/numical/prudence/tree/06-raw-results)
+
+# Fix acceptance tests
+* Eek!  No continuous integration process so I have allowed acceptance tests to lapse.  They now fail.
+* Fix this:
+* take a look: checkout tag [07-correct-acceptance-tests](https://github.com/numical/prudence/tree/07-correct-acceptance-tests) 
 
 # Immediate Plans
 1. make results in 'raw' mode more readable - a tree? say [react-json-view](https://github.com/mac-s-g/react-json-view)
